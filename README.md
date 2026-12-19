@@ -1,4 +1,4 @@
-# Validator retention audit
+# Imperfect Inspector: validator retention audits for LLM pipelines
 
 Code and data for the paper **"Is an Imperfect Inspector Still Worth Keeping? Reliability
 Analysis and Certified Audits of Output Validators in LLM Pipelines"**
